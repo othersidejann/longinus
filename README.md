@@ -157,4 +157,4 @@ src/
 
 ## License
 
-Private.
+MIT -- see [LICENSE](LICENSE).
