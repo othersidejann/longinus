@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  /* Color palette from spec */
+  --color-parchment: #FAF8F5;
+  --color-parchment-dark: #F5F1EB;
+  --color-ink: #2C2825;
+  --color-ink-light: #7A7470;
+  --color-ink-faint: #A39E99;
+  --color-border: #E8E4DF;
+  --color-border-dark: #D0CDC8;
+
+  --color-primary: #2E5A7C;
+  --color-primary-dark: #1E3D54;
+  --color-primary-light: #4A7A9C;
+  --color-primary-lighter: #5B9BC9;
+
+  --color-accent: #C46B4A;
+  --color-accent-dark: #A8553D;
+
+  --color-green: #6B9B7C;
+
+  /* Font families */
+  --font-heading: "Fraunces", serif;
+  --font-body: "Source Sans 3", sans-serif;
+}
+
+/* Orb gradient styles */
+.orb-crystal-sapphire {
+  background: conic-gradient(
+    from 45deg,
+    #5B9BC9 0deg,
+    #4A7A9C 45deg,
+    #2E5A7C 90deg,
+    #1E3D54 135deg,
+    #15293B 180deg,
+    #1E3D54 225deg,
+    #2E5A7C 270deg,
+    #4A7A9C 315deg,
+    #5B9BC9 360deg
+  );
+  box-shadow:
+    0 0 24px rgba(46, 90, 124, 0.4),
+    inset 0 2px 4px rgba(255, 255, 255, 0.2);
+}
+
+/* Journal ruled lines */
+.journal-lines {
+  background-image: repeating-linear-gradient(
+    #E8E4DF,
+    #E8E4DF 1px,
+    transparent 1px,
+    transparent 40px
+  );
+  background-size: 100% 40px;
+  background-position: 0 33px;
+}
+
+/* Hide scrollbar but keep scroll functionality */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Safe area padding for mobile */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}

@@ -1,0 +1,129 @@
+type,title,content,status,dueDate,tags,createdAt
+note,Meeting Notes: Q4 Planning,"## Attendees
+Sarah, Marcus, James, Ana
+
+## Key Decisions
+- Budget increase approved for cloud infrastructure (+20%)
+- New hire approved: Senior Backend Engineer
+- Q4 OKR: Reduce p99 latency to <200ms
+- Dashboard redesign shipping by Nov 15
+
+## Action Items
+- Marcus: Draft job description by Friday
+- Sarah: Finalize dashboard mockups
+- James: Set up load testing environment
+- Ana: Prepare client presentation deck",active,,"work,urgent",2026-02-27T14:58:00.554Z
+note,Project Architecture Notes,"Key decisions for the new platform:
+
+1. **API Layer**: Express.js with OpenAPI spec-first design
+2. **Database**: PostgreSQL with Drizzle ORM
+3. **Cache**: Redis for sessions + API response caching
+4. **Queue**: BullMQ for async job processing
+5. **Search**: Meilisearch (replacing Elasticsearch)
+
+Performance targets:
+- API p50 < 50ms
+- API p99 < 200ms
+- Search results < 100ms
+- Dashboard load < 2s",active,,work,2026-02-25T11:01:00.554Z
+note,Book Notes: Designing Data-Intensive Applications,"Chapter 5 - Replication
+
+- Leader-based replication: one leader accepts writes, followers replicate
+- Multi-leader: useful for multi-datacenter, but conflict resolution is hard
+- Leaderless: Dynamo-style, quorum reads/writes
+- Eventual consistency is not just a database property - it's a UX concern
+- Read-your-writes consistency matters most for user experience",active,,personal,2026-02-22T13:08:00.554Z
+note,Sourdough Recipe - Attempt #3,"## Timeline
+- 8:00 AM - Mix levain (1:5:5)
+- 12:00 PM - Autolyse (flour + water, no salt)
+- 12:30 PM - Add levain + salt
+- 1:00-5:00 PM - Bulk ferment with 4 stretch & folds every 30 min
+- 5:00 PM - Pre-shape
+- 5:20 PM - Final shape
+- 5:30 PM - Cold retard in fridge overnight
+- Next morning - Bake at 500°F with steam for 20 min, then 450°F for 25 min
+
+## Notes
+- Increased hydration to 78% - much better open crumb
+- Dutch oven gave better oven spring than baking stone
+- Salt: 2% of flour weight",active,,personal,2026-02-18T10:11:00.554Z
+note,Vim Keybindings Cheatsheet,"Custom keybindings I keep forgetting:
+
+- `<leader>ff` - Find files
+- `<leader>fg` - Live grep
+- `<leader>ca` - Code action
+- `gd` - Go to definition
+- `gr` - Go to references
+- `K` - Hover docs
+- `<C-k>` - Signature help
+- `[d` / `]d` - Prev/next diagnostic
+- `<leader>rn` - Rename symbol",active,,"work,personal",2026-02-12T06:55:00.554Z
+todo,Review auth module PR before Friday,"- [ ] Check OIDC token validation logic
+- [ ] Verify backwards compatibility with mobile clients
+- [ ] Run load tests on staging
+- [ ] Check for proper error handling on token refresh
+- [ ] Approve and merge",active,2026-02-28T17:36:00.554Z,"work,urgent",2026-02-26T14:33:00.554Z
+todo,Update API documentation,"- [ ] Document new rate limiting headers
+- [ ] Add examples for pagination cursor format
+- [ ] Update authentication section with OIDC flow
+- [ ] Add WebSocket API docs
+- [x] Fix broken links in quickstart guide",active,2026-03-02T18:41:00.554Z,work,2026-02-25T06:22:00.554Z
+todo,Set up monitoring dashboards,"- [ ] Create Grafana dashboard for API latency (p50, p95, p99)
+- [ ] Add error rate panel with alerting threshold
+- [ ] Set up business metrics dashboard (signups, active users, revenue)
+- [ ] Configure PagerDuty integration
+- [ ] Document runbook for common alerts",active,2026-03-04T18:15:00.554Z,work,2026-02-24T12:01:00.554Z
+todo,Grocery run,"- [ ] Bread flour (King Arthur)
+- [ ] Whole milk
+- [ ] Eggs (pasture-raised)
+- [ ] Avocados
+- [ ] Cherry tomatoes
+- [ ] Fresh basil
+- [x] Olive oil
+- [x] Parmesan",active,,personal,2026-02-27T14:13:00.554Z
+todo,Prepare conference talk proposal,"- [ ] Choose topic: Either 'Scaling SQLite' or 'Event Sourcing in Practice'
+- [ ] Write abstract (300 words)
+- [ ] Create outline with 5 key sections
+- [ ] Prepare 2-3 code demos
+- [ ] Submit to StrangeLoop and QCon",active,2026-03-06T08:16:00.554Z,"work,personal",2026-02-23T08:59:00.554Z
+todo,Dentist appointment,"- [x] Schedule cleaning - March 8th, 2:00 PM
+- [ ] Fill out new patient form online
+- [ ] Check if insurance covers the visit",active,2026-03-09T07:10:00.554Z,personal,2026-02-19T19:19:00.554Z
+todo,Email marketing team final assets,"- [x] Export hero banner at 2x resolution
+- [x] Prepare social media image variants
+- [ ] Write alt text for all images
+- [ ] Send via shared Drive folder",completed,,work,2026-02-24T06:50:00.554Z
+journal,Tuesday Reflection,"Felt particularly productive in the morning block today. Got through the entire auth refactor review in one sitting - something about that deep focus state just clicked.
+
+The standup went long because of the event sourcing debate. I think Marcus has a good point about starting small with just the payment domain. James seems worried about consistency but I think eventual consistency is fine for our use case.
+
+Need to be better about taking breaks. Skipped lunch again and felt the energy crash around 3 PM. Maybe I should set a timer.
+
+Highlight of the day: Ana's marketing materials look incredible. The new branding direction is warm and approachable - exactly what we needed.
+
+Tomorrow: Focus on the monitoring dashboard setup. Block 2 hours in the morning for it.",active,,personal,2026-02-27T18:23:00.554Z
+journal,Weekend Reflection,"Good weekend overall. The hike to Mission Peak was challenging but the view from the top was worth it. Need to do more outdoor activities - I've been too screen-heavy lately.
+
+Spent Saturday afternoon experimenting with sourdough again. Third attempt was the best yet - the higher hydration really made a difference. The crumb was much more open and the crust had that satisfying crackle.
+
+Read half of 'Designing Data-Intensive Applications' Chapter 5 on replication. The section on consistency models is making me rethink our caching strategy.
+
+Feeling good about the week ahead. The Q4 planning meeting set clear direction and I'm excited about the dashboard redesign project.",active,,personal,2026-02-25T13:26:00.554Z
+journal,Monthly Review - January,"## What went well
+- Shipped the rate limiting feature on time
+- Started sourdough hobby - 3 bakes, each better than the last
+- Read 2 technical books (DDIA, Staff Engineer)
+- Morning gym routine is sticking (4x/week)
+
+## What could improve
+- Still struggling with context switching between projects
+- Need to delegate more - tried to do everything on the auth migration myself
+- Sleep schedule slipped - averaging 6.5h instead of target 7.5h
+
+## Goals for February
+- Ship dashboard redesign
+- Write and submit conference talk proposal
+- Start meditation practice (10 min/day)
+- Read 'An Elegant Puzzle' by Will Larson",active,,personal,2026-02-13T07:30:00.554Z
+reminder,Team standup,Daily standup at 9:30 AM. Prepare update on monitoring dashboard progress.,active,,work,2026-02-27T16:34:00.554Z
+reminder,Submit conference talk proposal,Deadline for StrangeLoop CFP is March 1st. Need to finalize abstract and submit.,active,2026-03-02T14:31:00.554Z,"work,personal",2026-02-23T18:56:00.554Z
